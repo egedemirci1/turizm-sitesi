@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* Yerel görseller public/images altında */
 };
 
 export default nextConfig;
