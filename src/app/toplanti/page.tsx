@@ -14,7 +14,7 @@ const halls = [
     setup: "Tiyatro, sınıf, U düzeni",
   },
   {
-    name: "Lumera Boardroom",
+    name: "Lumeral Boardroom",
     capacity: "24 kişi",
     area: "45 m²",
     setup: "Yönetim kurulu düzeni",

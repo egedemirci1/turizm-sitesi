@@ -25,7 +25,7 @@ export function PageHero({
           alt=""
           fill
           priority
-          className="object-cover brightness-[0.92] saturate-[0.95]"
+          className="object-cover saturate-[1.02]"
           sizes="100vw"
         />
         <HeroScrim />

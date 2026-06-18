@@ -12,7 +12,7 @@ export default function RestoranPage() {
     <>
       <PageHero
         title="Restoran & Bar"
-        subtitle="Eskişehir'in kalbinde bir lezzet yolculuğu"
+        subtitle="Akdeniz'in kalbinde bir lezzet yolculuğu"
         image={images.restaurant}
       />
       <section className="py-20">

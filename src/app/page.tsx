@@ -20,10 +20,10 @@ export default function HomePage() {
         <div className="photo-frame absolute inset-x-4 top-24 bottom-6 md:inset-x-8">
           <Image
             src={images.hero}
-            alt="Lumera Otel lobi"
+            alt="Lumeral Otel Antalya — havuz ve deniz manzarası"
             fill
             priority
-            className="object-cover brightness-[0.92] saturate-[0.95]"
+            className="object-cover saturate-[1.02]"
             sizes="100vw"
           />
           <HeroScrim />
@@ -38,7 +38,8 @@ export default function HomePage() {
           <p className="mt-2 text-xl text-gold-light md:text-2xl">{site.tagline}</p>
           <p className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-white/95">
             Zarif konforu ve sürdürülebilir lüksü bir araya getiren beş yıldızlı
-            deneyim. UNESCO mirası Odunpazarı&apos;na yürüyüş mesafesinde.
+            deneyim. Akdeniz&apos;in turkuaz sularına ve tarihi Kaleiçi&apos;ne yürüyüş
+            mesafesinde.
           </p>
           <Link
             href={site.reservationUrl}
@@ -55,8 +56,8 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading
             eyebrow="Keşfedin"
-            title={`${site.name} Eskişehir'i keşfedin.`}
-            description="İhtişamlı odalar, etkileyici Aden Spa, seçkin salonlar ve lüks restoranlarla unutulmaz bir konaklama. Manzaralı odalarda tarihi keşfe davet ediyoruz."
+            title={`${site.fullName}'i keşfedin.`}
+            description="İhtişamlı odalar, etkileyici Aden Spa, seçkin salonlar ve lüks restoranlarla unutulmaz bir konaklama. Manzaralı odalarda Akdeniz'e davet ediyoruz."
           />
           <div className="mt-12 grid items-center gap-12 lg:grid-cols-2">
             <Photo
@@ -68,8 +69,9 @@ export default function HomePage() {
             />
             <div>
               <p className="text-muted leading-relaxed">
-                Lumera Eskişehir, şehrin kültürel kalbi Odunpazarı&apos;nda modern
-                mimari ile geleneksel dokuyu buluşturuyor. Ödüllü mutfağımız,
+                {site.fullName}, Akdeniz kıyısında Kaleiçi ve Konyaaltı Plajı&apos;na
+                yakın konumda modern mimari ile doğal güzellikleri buluşturuyor. Ödüllü
+                mutfağımız,
                 sürdürülebilirlik taahhüdümüz ve kişiselleştirilmiş hizmet anlayışımız
                 ile misafirlerimize eşsiz bir deneyim sunuyoruz.
               </p>
@@ -118,7 +120,7 @@ export default function HomePage() {
                 align="left"
                 eyebrow="Lezzet"
                 title="Restoran & Bar"
-                description="Eskişehir'in kalbinde bir lezzet yolculuğuna çıkın. Türk ve uluslararası mutfağın en özel seçenekleri usta şeflerimizin dokunuşuyla."
+                description="Antalya'nın eşsiz lezzetleriyle bir yolculuğa çıkın. Türk ve Akdeniz mutfağının en özel seçenekleri usta şeflerimizin dokunuşuyla."
               />
               <Link
                 href="/restoran"
@@ -204,7 +206,7 @@ export default function HomePage() {
               />
               <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-teal/90 to-transparent p-8">
                 <h2 className="font-serif text-3xl text-white">Özel Düğünler</h2>
-                <p className="mt-2 text-white/80">Hayallerinizdeki gün için Lumera</p>
+                <p className="mt-2 text-white/80">Hayallerinizdeki gün için Lumeral</p>
               </div>
             </Link>
           </div>
@@ -242,7 +244,7 @@ export default function HomePage() {
 
       <SectionHeading
         title="Anlarımız"
-        description="Lumera'da yaşanan unutulmaz anlardan kareler"
+        description="Lumeral'da yaşanan unutulmaz anlardan kareler"
       />
       <ImageGallery images={[...images.gallery]} />
     </>

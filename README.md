@@ -1,6 +1,6 @@
-# Lumera Otel Eskişehir
+# Lumeral Otel Antalya
 
-Lumera Otel Eskişehir için hazırlanmış Next.js frontend projesi.
+Lumeral Otel Antalya için hazırlanmış Next.js frontend projesi.
 
 ## Özellikler
 

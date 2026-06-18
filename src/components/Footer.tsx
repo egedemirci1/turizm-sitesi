@@ -98,7 +98,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-wrap gap-x-6 gap-y-2 border-t border-white/10 pt-8 text-xs text-white/60">
+        <div className="mt-12 flex flex-wrap justify-center gap-x-6 gap-y-2 border-t border-white/10 pt-8 text-center text-xs text-white/60">
           {footerLinks.map((link) => (
             <Link key={link.href} href={link.href} className="hover:text-white">
               {link.label}

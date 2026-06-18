@@ -64,7 +64,23 @@ body {
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55);
 }
 
-/* Gallery scroll */
+/* Native date input — form dışı kullanım için */
+.date-input {
+  appearance: none;
+  -webkit-appearance: none;
+  color-scheme: light;
+}
+
+.date-input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.55;
+  filter: sepia(0.4) saturate(2) hue-rotate(5deg);
+}
+
+.date-input::-webkit-calendar-picker-indicator:hover {
+  opacity: 0.85;
+}
+
 .gallery-scroll {
   scrollbar-width: thin;
   scrollbar-color: var(--gold) transparent;

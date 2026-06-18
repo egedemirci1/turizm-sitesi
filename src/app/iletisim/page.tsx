@@ -9,7 +9,7 @@ export const metadata = { title: "İletişim" };
 export default function IletisimPage() {
   return (
     <>
-      <PageHero title="İletişim" subtitle="Sorularınız için yanınızdayız" image={images.lobby} />
+      <PageHero title="İletişim" subtitle="Sorularınız için yanınızdayız" image={images.contactHero} />
       <section className="py-20">
         <div className="mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-2 lg:px-8">
           <div>
@@ -34,8 +34,8 @@ export default function IletisimPage() {
             </ul>
             <div className="photo-frame mt-10 aspect-video bg-cream">
               <iframe
-                title="Lumera Otel konum"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24476.5!2d30.52!3d39.76!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMznCsDQ1JzM2LjAiTiAzMMKwMzEnMTIuMCJF!5e0!3m2!1str!2str!4v1"
+                title="Lumeral Otel konum"
+                src={site.mapEmbedUrl}
                 className="h-full w-full border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

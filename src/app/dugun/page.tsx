@@ -29,7 +29,7 @@ export default function DugunPage() {
   return (
     <>
       <PageHero
-        title="Özel Düğünler için Lumera"
+        title="Özel Düğünler için Lumeral"
         subtitle="Hayatınızdaki en özel günü birlikte kutlayalım"
         image={images.wedding}
         showCta
@@ -61,7 +61,7 @@ export default function DugunPage() {
               <Image src={images.wedding} alt="Düğün salonu" fill className="object-cover" sizes="50vw" />
             </div>
             <div className="relative aspect-[4/3] photo-frame">
-              <Image src={images.breakfast} alt="Düğün sofrası" fill className="object-cover" sizes="50vw" />
+              <Image src={images.weddingDetail} alt="Düğün organizasyonu" fill className="object-cover" sizes="50vw" />
             </div>
           </div>
           <div className="mt-12 text-center">

@@ -9,7 +9,7 @@ type HeroContentProps = {
 export function HeroContent({ children, className = "" }: HeroContentProps) {
   return (
     <div
-      className={`relative z-10 mx-auto max-w-4xl rounded-2xl border border-white/10 bg-teal/25 px-6 py-10 text-center text-white shadow-2xl backdrop-blur-[2px] md:px-12 md:py-12 ${className}`}
+      className={`relative z-10 mx-auto max-w-4xl rounded-2xl border border-white/12 bg-teal/18 px-6 py-10 text-center text-white shadow-xl backdrop-blur-[2px] md:px-12 md:py-12 ${className}`}
     >
       <div className="hero-text">{children}</div>
     </div>

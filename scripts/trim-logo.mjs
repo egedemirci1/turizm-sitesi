@@ -6,10 +6,13 @@ import sharp from "sharp";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, "..");
 const source = path.join(root, "public", "logo.png");
-const outputs = [
-  path.join(root, "public", "logo.png"),
-  path.join(root, "src", "app", "icon.png"),
-];
+const outputs = {
+  logo: path.join(root, "public", "logo.png"),
+  icon: path.join(root, "src", "app", "icon.png"),
+  appleIcon: path.join(root, "src", "app", "apple-icon.png"),
+};
+
+const FAVICON_SIZE = 192;
 
 /** Siyah arka planda altın logonun sınırlarını bul */
 async function findContentBounds(inputPath) {
@@ -69,14 +72,43 @@ const cropHeight = Math.min(
 
 const cropped = await sharp(source)
   .extract({ left, top, width: cropWidth, height: cropHeight })
+  .ensureAlpha()
+  .raw()
+  .toBuffer({ resolveWithObject: true });
+
+const { data, info } = cropped;
+const { width, height, channels } = info;
+
+for (let i = 0; i < data.length; i += channels) {
+  const lum =
+    0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2];
+  if (lum <= 35) {
+    data[i + 3] = 0;
+  }
+}
+
+const transparentLogo = await sharp(data, {
+  raw: { width, height, channels },
+})
   .png({ compressionLevel: 9 })
   .toBuffer();
 
-const after = await sharp(cropped).metadata();
+const after = await sharp(transparentLogo).metadata();
+const iconSide = Math.max(after.width, after.height);
 
-for (const out of outputs) {
-  await sharp(cropped).toFile(out);
-}
+const favicon = await sharp(transparentLogo)
+  .resize({
+    width: FAVICON_SIZE,
+    height: FAVICON_SIZE,
+    fit: "contain",
+    background: { r: 0, g: 0, b: 0, alpha: 0 },
+  })
+  .png({ compressionLevel: 9 })
+  .toBuffer();
+
+await sharp(transparentLogo).toFile(outputs.logo);
+await sharp(favicon).toFile(outputs.icon);
+await sharp(favicon).toFile(outputs.appleIcon);
 
 const metaPath = path.join(root, "src", "lib", "logo-meta.json");
 fs.writeFileSync(
@@ -87,4 +119,4 @@ fs.writeFileSync(
 console.log(
   `Önce: ${before.width}x${before.height} → Sonra: ${after.width}x${after.height}`
 );
-console.log(`Güncellendi: ${outputs.join(", ")}`);
+console.log(`Güncellendi: ${Object.values(outputs).join(", ")}`);

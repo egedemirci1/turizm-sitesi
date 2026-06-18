@@ -2,15 +2,17 @@ import { images } from "./images";
 import type { NavItem, Room, Service } from "./types";
 
 export const site = {
-  name: "Lumera Otel",
-  tagline: "Eskişehir",
-  fullName: "Lumera Otel Eskişehir",
+  name: "Lumeral Otel",
+  tagline: "Antalya",
+  fullName: "Lumeral Otel Antalya",
   description:
-    "Zarif konforu ve sürdürülebilir lüksü bir araya getiren beş yıldızlı konaklama deneyimi.",
-  phone: "0 222 000 00 00",
-  email: "info@lumeraotel.com",
+    "Akdeniz'in incisinde zarif konforu ve sürdürülebilir lüksü bir araya getiren beş yıldızlı konaklama deneyimi.",
+  phone: "0 242 000 00 00",
+  email: "info@lumeralotel.com",
   address:
-    "Dede Mahallesi, Haktanır Sokak No:4 Bademlik, 26030 Odunpazarı / Eskişehir",
+    "Güzeloba Mahallesi, Lara Caddesi No: 142, 07230 Muratpaşa / Antalya",
+  mapEmbedUrl:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31935.8!2d30.7133!3d36.8969!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14c39aaeddadadc1%3A0x95c69f762f4e9e4!2sAntalya!5e0!3m2!1str!2str!4v1",
   reservationUrl: "/rezervasyon",
   social: {
     instagram: "https://www.instagram.com",
@@ -66,33 +68,50 @@ export const rooms: Room[] = [
     name: "Deluxe French City",
     category: "Deluxe",
     size: "35 m²",
-    view: "Şehir manzarası",
+    view: "Deniz manzarası",
     description:
-      "Şehir manzaralı odamızda Eskişehir'in ışıklarını izleyin. İş ve şehir gezileri için ideal.",
+      "Deniz manzaralı odamızda Akdeniz'in turkuaz sularını izleyin. İş ve sahil gezileri için ideal.",
     image: images.roomCity,
-    amenities: ["King yatak", "Şehir manzarası", "Çalışma masası", "Smart TV"],
+    amenities: ["King yatak", "Deniz manzarası", "Çalışma masası", "Smart TV"],
   },
   {
     slug: "executive-suite",
     name: "Executive Suite",
     category: "Suite",
     size: "65 m²",
-    view: "Panoramik şehir",
+    view: "Panoramik deniz",
     description:
       "Ayrı oturma odası, jakuzi ve butler hizmetiyle üst düzey konaklama.",
     image: images.roomSuite,
     amenities: ["Jakuzi", "Butler", "Lounge erişimi", "Ücretsiz kahvaltı"],
   },
   {
-    slug: "corner-suite",
-    name: "Corner Suite",
+    slug: "honeymoon-suite",
+    name: "Honeymoon Suite",
     category: "Suite",
-    size: "72 m²",
-    view: "Köşe panoramik",
+    size: "75 m²",
+    view: "Panoramik deniz ve dağ manzarası",
     description:
-      "Geniş köşe süitimiz toplantı ve özel kutlamalar için mükemmel bir seçenek.",
-    image: images.lobby,
-    amenities: ["2 oda", "Yemek alanı", "VIP check-in", "Geç çıkış"],
+      "Unutulmaz bir başlangıç için tasarlanan balayı süitimizde romantizm ve lüks bir arada. Panoramik manzaralı özel balkon, oda içi ve balkon jakuzisi, şampanya servisi ve size özel romantik konsept sizi bekliyor.",
+    image: images.roomHoneymoon,
+    amenities: [
+      "King yatak",
+      "Çift jakuzi",
+      "Şampanya ikramı",
+      "Özel balkon",
+      "Romantik konsept",
+    ],
+  },
+  {
+    slug: "deluxe-pool-view",
+    name: "Deluxe Pool View",
+    category: "Deluxe",
+    size: "38 m²",
+    view: "Havuz manzarası",
+    description:
+      "Havuz ve palmiye bahçesine bakan özel balkonlu odamızda Akdeniz güneşinin keyfini çıkarın. Premium yatak takımı, rain shower ve gün batımı manzarası.",
+    image: images.roomPoolView,
+    amenities: ["King yatak", "Havuz manzarası", "Özel balkon", "Nespresso"],
   },
 ];
 
@@ -110,16 +129,16 @@ export const services: Service[] = [
 export const restaurants = [
   {
     name: "Aden Restaurant",
-    cuisine: "Türk & Dünya Mutfağı",
+    cuisine: "Türk & Akdeniz Mutfağı",
     description:
-      "Usta şeflerimizin imzasını taşıyan menüde mevsimsel ürünler ve şarap eşleştirmeleri.",
+      "Usta şeflerimizin imzasını taşıyan menüde Akdeniz'in taze ürünleri, mevsimsel lezzetler ve şarap eşleştirmeleri.",
     image: images.restaurant,
   },
   {
-    name: "Lumera Bar",
+    name: "Lumeral Bar",
     cuisine: "Kokteyl & Atıştırmalık",
     description:
-      "Akşam saatlerinde canlı müzik eşliğinde özel kokteyller ve tapas.",
+      "Akşam saatlerinde deniz manzarası eşliğinde canlı müzik, özel kokteyller ve tapas.",
     image: images.bar,
   },
 ];

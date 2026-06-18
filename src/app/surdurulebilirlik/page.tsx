@@ -37,8 +37,8 @@ export default function SurdurulebilirlikPage() {
             </div>
             <div className="relative aspect-[3/4] photo-frame">
               <Image
-                src={images.city}
-                alt="Doğa ve şehir"
+                src={images.sustainabilityPool}
+                alt="Havuz başı geri dönüşüm istasyonları"
                 fill
                 className="object-cover"
                 sizes="50vw"

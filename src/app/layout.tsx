@@ -23,11 +23,6 @@ export const metadata: Metadata = {
     template: `%s | ${site.fullName}`,
   },
   description: site.description,
-  icons: {
-    icon: [{ url: "/logo.png", type: "image/png" }],
-    shortcut: "/logo.png",
-    apple: "/logo.png",
-  },
 };
 
 export default function RootLayout({
